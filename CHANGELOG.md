@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.14.0](https://github.com/arisu-archive/arona-flatbuffers/compare/v0.13.0...v0.14.0) (2026-12-08)
+
+
+### Features
+
+* **apk:** generate schema for 1.96.484093 ([#93](https://github.com/arisu-archive/arona-flatbuffers/issues/93)) ([cefa79e](https://github.com/arisu-archive/arona-flatbuffers/commit/cefa79e3eedd851313c161ce8d4ca00f5a86d9fe))
+
 ## [0.13.0](https://github.com/arisu-archive/arona-flatbuffers/compare/v0.12.0...v0.13.0) (2026-11-10)
 
 
