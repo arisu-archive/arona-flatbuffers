@@ -1,10 +1,10 @@
-include "DisplayGroupType.fbs";
+include "../flatdata/DisplayGroupType.fbs";
 
 namespace MX.Data.Excel;
 
 table KeyMappingExcel {
     id: string;
-    display_group_type: DisplayGroupType;
+    display_group_type: FlatData.DisplayGroupType;
     group_id: string;
     enable_custom_mapping: bool;
     display_custom_mapping: bool;

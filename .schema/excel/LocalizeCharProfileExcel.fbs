@@ -1,4 +1,4 @@
-include "Club.fbs";
+include "../flatdata/Club.fbs";
 
 namespace MX.Data.Excel;
 
@@ -34,7 +34,7 @@ table LocalizeCharProfileExcel {
     family_name_ruby_en: string;
     personal_name_en: string;
     personal_name_ruby_en: string;
-    club: Club;
+    club: FlatData.Club;
     club_name_for_gacha_kr: string;
     club_name_for_gacha_jp: string;
     club_name_for_gacha_th: string;
