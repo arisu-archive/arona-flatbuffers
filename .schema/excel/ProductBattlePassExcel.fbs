@@ -1,5 +1,5 @@
-include "ParcelType.fbs";
-include "StoreType.fbs";
+include "../flatdata/ParcelType.fbs";
+include "../flatdata/StoreType.fbs";
 
 namespace MX.Data.Excel;
 
@@ -7,11 +7,11 @@ table ProductBattlePassExcel {
     id: long;
     product_id: string;
     teen_product_id: string;
-    store_type: StoreType;
+    store_type: FlatData.StoreType;
     price: long;
     purchase_count_limit: long;
     battle_pass_product_group_id: long;
-    parcel_type: [ParcelType];
+    parcel_type: [FlatData.ParcelType];
     parcel_id: [long];
     parcel_amount: [long];
 }

@@ -1,14 +1,14 @@
-include "AchievementType.fbs";
-include "ConditionType.fbs";
+include "../flatdata/AchievementType.fbs";
+include "../flatdata/ConditionType.fbs";
 
 namespace MX.Data.Excel;
 
 table GooglePlayAchievementExcel {
     id: long;
-    condition_type: ConditionType;
+    condition_type: FlatData.ConditionType;
     condition_value: long;
     google_play_id: string;
-    achievement_type: AchievementType;
+    achievement_type: FlatData.AchievementType;
 }
 
 root_type GooglePlayAchievementExcel;

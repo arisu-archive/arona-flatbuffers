@@ -1,5 +1,5 @@
-include "EquipmentOptionType.fbs";
-include "NodeGrade.fbs";
+include "../flatdata/EquipmentOptionType.fbs";
+include "../flatdata/NodeGrade.fbs";
 
 namespace MX.Data.Excel;
 
@@ -8,12 +8,12 @@ table EngraveTreeExcel {
     node_index: int;
     is_unlock: bool;
     pre_node_index: [int];
-    grade_type: NodeGrade;
+    grade_type: FlatData.NodeGrade;
     localize_etc_id: string;
     recipe: long;
     max_level: long;
     learn_skill_slot: string;
-    stat_type: [EquipmentOptionType];
+    stat_type: [FlatData.EquipmentOptionType];
     stat_value: [long];
 }
 

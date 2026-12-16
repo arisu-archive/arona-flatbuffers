@@ -1,9 +1,9 @@
-include "DisplayGroupType.fbs";
+include "../flatdata/DisplayGroupType.fbs";
 
 namespace MX.Data.Excel;
 
 table KeyMappingGroupInfoExcel {
-    display_group_type: DisplayGroupType;
+    display_group_type: FlatData.DisplayGroupType;
     localize_key_mapping_display_group_id: uint;
 }
 
